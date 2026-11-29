@@ -1,0 +1,17 @@
+CREATE SEQUENCE ORDERS_SEQ
+    INCREMENT BY 1
+    START WITH 1000
+    MINVALUE 1
+    MAXVALUE 99999999
+    NOCYCLE
+    NOCACHE;
+
+COLUMN sequence_name FORMAT A15
+
+SELECT sequence_name, min_value, max_value, increment_by
+  FROM user_sequences
+ WHERE sequence_name = 'ORDERS_SEQ';
+
+SELECT ORDERS_SEQ.NEXTVAL FROM DUAL;
+
+SELECT ORDERS_SEQ.NEXTVAL FROM DUAL;
