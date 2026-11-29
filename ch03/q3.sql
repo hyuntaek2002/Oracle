@@ -1,0 +1,6 @@
+COLUMN emp_name FORMAT A25
+
+SELECT employee_id, emp_name
+  FROM employees
+ WHERE commission_pct IS NULL
+ ORDER BY employee_id;
